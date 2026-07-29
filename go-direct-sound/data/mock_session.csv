@@ -1,0 +1,11 @@
+timestamp,elapsed_seconds,sound_level_dba,unit,threshold_dba,exceeded_threshold,alert_triggered
+2026-07-29T15:00:00+08:00,0.0,62.0,dBA,85.0,False,False
+2026-07-29T15:00:01+08:00,1.0,64.5,dBA,85.0,False,False
+2026-07-29T15:00:02+08:00,2.0,70.0,dBA,85.0,False,False
+2026-07-29T15:00:03+08:00,3.0,86.2,dBA,85.0,True,True
+2026-07-29T15:00:04+08:00,4.0,88.1,dBA,85.0,True,False
+2026-07-29T15:00:05+08:00,5.0,81.3,dBA,85.0,False,False
+2026-07-29T15:00:06+08:00,6.0,79.0,dBA,85.0,False,False
+2026-07-29T15:00:07+08:00,7.0,90.4,dBA,85.0,True,False
+2026-07-29T15:00:08+08:00,8.0,84.9,dBA,85.0,False,False
+2026-07-29T15:00:09+08:00,9.0,76.5,dBA,85.0,False,False

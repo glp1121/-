@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.matplotlib-cache/
+.DS_Store
+*.pyc
+
+# Keep the checked-in mock files, but ignore future local sessions by default.
+data/*.csv
+!data/mock_session.csv
+results/*.png
+results/*.json
+!results/mock_session.png
+!results/mock_session.json
